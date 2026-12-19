@@ -15,7 +15,14 @@ The two larger projects are [OmniSight](https://github.com/Craxti/OmniSight), a 
 
 ## Stack
 
-Python · FastAPI · PostgreSQL · Docker · asyncio · Redis
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img alt="asyncio" src="https://img.shields.io/badge/asyncio-FFD43B?style=for-the-badge&logo=python&logoColor=black" />
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" />
+</p>
 
 ## Links
 
